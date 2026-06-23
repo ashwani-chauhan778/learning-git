@@ -1,1 +1,2 @@
 hey, this is about the mindset of solving LEETCODE.
+hello once more
